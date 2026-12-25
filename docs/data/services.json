@@ -658,5 +658,16 @@
       "tor": null
     },
     "logo": "https://xmrbazaar.com/img/avatars/d8e12f61dbdd864994c980b47f886ceaa16af0b3.jpeg"
+  },
+  {
+    "name": "Silent.Exchange",
+    "description": "Swaps de criptomoedas sem conta e sem cadastro",
+    "detailedDescription": "Serviço de swap de criptomoedas sem conta, sem cadastro e sem e-mail, ativo desde 2021. Mais de 1.100 moedas e redes (a lista exata muda conforme a disponibilidade do mercado), com taxa fixa ou flutuante; as moedas chegam no endereço de carteira que você escolher. Dois modos: Open Trades (padrão; uma verificação AML automática pode pausar um depósito sinalizado e perguntar a origem das moedas, raramente pedindo documento) e Silent Trades (sem KYC; um depósito sinalizado volta para o seu endereço de reembolso, descontada a taxa de rede; até cerca de US$ 10.000 por troca). Funciona com JavaScript desativado, via Tor e também via I2P (silentexchange.i2p).",
+    "categories": ["Exchange", "Swap"],
+    "links": {
+      "web": "https://silent.exchange/?s=l-criptolivre",
+      "tor": "http://silentxwxzkwpftbscmuwy5yuxbfvgzb2nlpzgc26rd4sdmimtujblid.onion/"
+    },
+    "logo": "https://silent.exchange/assets/images/icon-192.png"
   }
 ]
